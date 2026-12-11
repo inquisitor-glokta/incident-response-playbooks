@@ -1,0 +1,7 @@
+timestamp,EventCode,host,TargetUserName,IpAddress,LogonType,Status,SubjectUserName,GroupName,MemberName
+2026-10-14T08:01:12Z,4625,WS-014,jsmith,10.20.5.44,3,0xC000006A,,,
+2026-10-14T08:01:35Z,4625,WS-014,jsmith,10.20.5.44,3,0xC000006A,,,
+2026-10-14T08:02:01Z,4625,WS-014,jsmith,10.20.5.44,3,0xC000006A,,,
+2026-10-14T08:03:18Z,4624,WS-014,jsmith,10.20.5.44,3,0x0,,,
+2026-10-14T08:09:40Z,4728,DC-01,,,,"",admin01,Domain Admins,jsmith
+2026-10-14T08:10:05Z,4624,DC-01,jsmith,10.20.5.44,10,0x0,,,
